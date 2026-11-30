@@ -57,7 +57,7 @@ I build software that gives AI enough context and tools to do useful work inside
   </tr>
   <tr>
     <td width="58%">
-      <h3><a href="https://keep.church">Keep (keep.church)</a></h3>
+      <h3>Keep (Pastoral Care Tool)</h3>
       <p>Volunteer pastoral care analytics tool built for my home church (New Life Canton) connected to Planning Center.</p>
       <p>Analyzes check-in, giving, group, and attendance patterns across 271 households to flag drifting families for pastoral follow-up.</p>
     </td>
