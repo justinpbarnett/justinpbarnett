@@ -2,79 +2,64 @@
 
 # Justin Barnett
 
-**Full-stack software engineering, Rock RMS & ministry tech, and practical AI developer tools.**
-
-I build software that gives AI enough context and tools to do useful work inside existing workflows, while keeping humans in charge of judgment, safety, and taste.
+**Building open-source harnesses for local models. Real 3090 benchmarks, deterministic evals, zero hype.**
 
 <p>
-  <a href="https://linkedin.com/in/justin-p-barnett"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-justin--p--barnett-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://x.com/justinpbarnett"><img alt="X" src="https://img.shields.io/badge/X-@justinpbarnett-111111?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://github.com/CoplayDev/unity-mcp"><img alt="MCP for Unity" src="https://img.shields.io/badge/MCP%20for%20Unity-built%20%26%20sold-2f6f73?style=for-the-badge"></a>
-  <img alt="Focus" src="https://img.shields.io/badge/focus-C%23%20%2F%20SQL%20%2F%20Rock%20RMS-3b4454?style=for-the-badge">
-</p>
-
-<p>
-  <img alt="C# and .NET" src="https://img.shields.io/badge/-C%23%20%26%20.NET-181717?style=flat-square">
-  <img alt="SQL Server" src="https://img.shields.io/badge/-SQL%20Server-181717?style=flat-square">
-  <img alt="Rock RMS" src="https://img.shields.io/badge/-Rock%20RMS-181717?style=flat-square">
-  <img alt="Vue and TypeScript" src="https://img.shields.io/badge/-Vue%20%26%20TypeScript-181717?style=flat-square">
-  <img alt="Practical AI tooling" src="https://img.shields.io/badge/-practical%20AI%20tooling-181717?style=flat-square">
+  <a href="https://justinpbarnett.com"><img alt="Website" src="https://img.shields.io/badge/justinpbarnett.com-0B0C0E?style=for-the-badge&logoColor=FFD60A"></a>
+  <a href="https://x.com/justinpbarnett"><img alt="X" src="https://img.shields.io/badge/X-@JustinPBarnett-141517?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://youtube.com/@JustinPBarnett"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-43K%20subs-141517?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://justinpbarnett.com/benchmarks.html"><img alt="3090 Benchmarks" src="https://img.shields.io/badge/RTX%203090-Bench%20Ledger-FFD60A?style=for-the-badge&labelColor=141517"></a>
 </p>
 
 </div>
 
+---
+
+## Featured Project: Kyber
+
+**Kyber** is a deterministic-first local-model coding harness engineered for 24 GB hardware: tight KV-cache budgets, strict tool schemas, multi-worker eval runs, and real test gates so a single RTX 3090 solves real engineering tasks at `$0.00` API cost.
+
+> **Release notice:** Releasing open source Jan 6, 2027 (currently submitted to a live competition).
+
+---
+
+## Focus
+
+Better weights alone still lose inside cloud-built wrappers. Frontier cloud models want a cage removed; 24 GB local models need harnesses built for their physics.
+
+Everything I test runs on a single 24 GB RTX 3090 at `$0.00` API cost, measured by verified solve rate and wall-clock time per solved task instead of raw `tok/s`.
+
+### Latest 3090 Bench Snapshot (`Qwen4-35B` · 12 SWE-bench Verified tasks)
+
+| Stack | Verified Pass | Median Wall | Median Tokens | Prefix Cache | Timeouts | Source |
+| --- | :---: | ---: | ---: | ---: | ---: | --- |
+| **Strata + `UD-IQ4_XS`** | **10/12 (83.3%)** | **267s** | 380K | 91.0% | **0** | [3-way A/B](https://x.com/justinpbarnett/status/2129734945044156872) |
+| `llama.cpp` + `UD-IQ4_XS` | 10/12 (83.3%) | 278s | **365K** | **95.7%** | 1 | [Initial A/B](https://x.com/justinpbarnett/status/2129716959717556254) |
+| Strata + `GSQ-RCO-IQ3_XXS` | 9/12 (75.0%) | 341s | 523K | 93.0% | 3 | [Initial A/B](https://x.com/justinpbarnett/status/2129716959717556254) |
+
+Full ledger and methodology: [justinpbarnett.com/benchmarks.html](https://justinpbarnett.com/benchmarks.html)
+
+## Selected Work
+
+| Project | What it is |
+| --- | --- |
+| **Kyber** *(Flagship · Jan 6, 2027)* | Local-model coding harness for 24 GB GPUs. Releasing open source Jan 6, 2027 (currently submitted to a live competition). |
+| [**justinpbarnett/ai**](https://github.com/justinpbarnett/ai) | Open-source agent harnesses, reusable skills, configs, and deterministic verification scripts used daily across local and frontier coding loops. |
+| [**MCP for Unity**](https://github.com/CoplayDev/unity-mcp) | Built the original Model Context Protocol bridge giving coding agents structured tools inside the Unity Editor. Sold to Coplay, where it continues as open source (`16.5K+` stars). |
+| **essai** | Local-first essay-writing harness built around Socratic outlines, verified first-party sources, blind multi-variant critique, and deterministic prose checks. |
+
 ## Operating Bias
 
-| I like | I avoid |
+| I optimize for | I avoid |
 | --- | --- |
-| Local-first systems with inspectable data | Opaque automation that cannot explain itself |
-| Agent tools with tight feedback loops | Demos that only work in the happy path |
-| Human review at the right boundary | Outsourcing judgment to the model |
-| Useful integrations inside real tools | Building a separate AI app for everything |
-
-## Built
-
-<table>
-  <tr>
-    <td width="58%">
-      <h3><a href="https://github.com/CoplayDev/unity-mcp">MCP for Unity</a></h3>
-      <p>I built the original Unity MCP bridge that lets AI assistants control the Unity Editor through the Model Context Protocol.</p>
-      <p>The project became a widely used open-source Unity AI tool and was sold to Coplay, where it continues as <code>CoplayDev/unity-mcp</code>.</p>
-      <p>
-        <a href="https://github.com/CoplayDev/unity-mcp"><img alt="stars" src="https://img.shields.io/github/stars/CoplayDev/unity-mcp?style=flat&label=stars"></a>
-        <a href="https://github.com/CoplayDev/unity-mcp/forks"><img alt="forks" src="https://img.shields.io/github/forks/CoplayDev/unity-mcp?style=flat&label=forks"></a>
-        <a href="https://github.com/CoplayDev/unity-mcp/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/github/license/CoplayDev/unity-mcp?style=flat"></a>
-      </p>
-    </td>
-    <td width="42%">
-      <strong>Agent tools exposed</strong><br>
-      Scenes and GameObjects<br>
-      Assets and materials<br>
-      Script creation and edits<br>
-      Console logs and validation<br>
-      Editor automation
-    </td>
-  </tr>
-  <tr>
-    <td width="58%">
-      <h3>Keep (Pastoral Care Tool)</h3>
-      <p>Volunteer pastoral care analytics tool built for my home church (New Life Canton) connected to Planning Center.</p>
-      <p>Analyzes check-in, giving, group, and attendance patterns across 271 households to flag drifting families for pastoral follow-up.</p>
-    </td>
-    <td width="42%">
-      <strong>Stack &amp; scope</strong><br>
-      Planning Center API<br>
-      PostgreSQL / Supabase<br>
-      REST APIs &amp; automated reports<br>
-      271 households piloted<br>
-      51 drifting households flagged
-    </td>
-  </tr>
-</table>
+| Wall-clock time per solved task on 24 GB hardware | Raw `tok/s` benchmarks divorced from solve rate |
+| Tight KV-cache budgets, strict tool schemas, real test gates | Dropping local models into cloud-sized wrappers |
+| Local-first tools with inspectable logs and state | Opaque automation that cannot explain failures |
+| Owning the tools on your bench | Renting your workflow to a $200/mo API |
 
 ## Contributed
 
-Projects I have worked on.
+Open-source agent and coding tools with merged contributions.
 
 <!-- contributed-projects:start -->
 <!-- This section is generated by scripts/update_contributed_projects.py. -->
@@ -85,8 +70,8 @@ Projects I have worked on.
 | [Q00/ouroboros](https://github.com/Q00/ouroboros) | 6,410 |
 <!-- contributed-projects:end -->
 
-## Contact
+## Links
 
-- Website: [justinpbarnett.com](https://justinpbarnett.com)
-- LinkedIn: [linkedin.com/in/justin-p-barnett](https://linkedin.com/in/justin-p-barnett)
-- X: [@justinpbarnett](https://x.com/justinpbarnett)
+- Site & Benchmarks: [justinpbarnett.com](https://justinpbarnett.com)
+- X: [@JustinPBarnett](https://x.com/justinpbarnett)
+- YouTube: [@JustinPBarnett](https://youtube.com/@JustinPBarnett) (~43K subscribers, 3M+ views)
