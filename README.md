@@ -2,10 +2,11 @@
 
 # Justin Barnett
 
-**Building open-source harnesses for local models. Real 3090 benchmarks, deterministic evals, zero hype.**
+**Software engineer working on AI security, verification tooling, and production AppSec. Incoming MSCS at Georgia Tech.**
 
 <p>
   <a href="https://justinpbarnett.com"><img alt="Website" src="https://img.shields.io/badge/justinpbarnett.com-0B0C0E?style=for-the-badge&logoColor=FFD60A"></a>
+  <a href="https://linkedin.com/in/justin-p-barnett"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Justin%20Barnett-141517?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://x.com/justinpbarnett"><img alt="X" src="https://img.shields.io/badge/X-@JustinPBarnett-141517?style=for-the-badge&logo=x&logoColor=white"></a>
   <a href="https://youtube.com/@JustinPBarnett"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-43K%20subs-141517?style=for-the-badge&logo=youtube&logoColor=white"></a>
   <a href="https://justinpbarnett.com/benchmarks.html"><img alt="3090 Benchmarks" src="https://img.shields.io/badge/RTX%203090-Bench%20Ledger-FFD60A?style=for-the-badge&labelColor=141517"></a>
@@ -15,47 +16,26 @@
 
 ---
 
-## Featured Project: Kyber
+## What I work on
 
-**Kyber** is a deterministic-first local-model coding harness engineered for 24 GB hardware: tight KV-cache budgets, strict tool schemas, multi-worker eval runs, and real test gates so a single RTX 3090 solves real engineering tasks at `$0.00` API cost.
-
-> **Release notice:** Releasing open source Jan 6, 2027 (currently submitted to a live competition).
+- **Production AppSec and IAM:** Role consolidation with grant-diff checks, tiered MFA rollout, Cloudflare WAF and origin hardening, and least-privilege API scoping.
+- **Static auditing:** Read-only security and reliability checks across production templates, workflows, and data views.
+- **Automated patching:** Coding-agent pipelines that turn scoped bugs and CVEs into tested staging pull requests for human review.
+- **Verification and security research:** Static AST checks, local RTX 3090 agent evals, and active bug bounty research.
+- **Graduate study:** Incoming M.S. in Computer Science (Computing Systems and Security) at Georgia Tech, starting January 2027.
 
 ---
 
-## Focus
-
-Better weights alone still lose inside cloud-built wrappers. Frontier cloud models want a cage removed; 24 GB local models need harnesses built for their physics.
-
-Everything I test runs on a single 24 GB RTX 3090 at `$0.00` API cost, measured by verified solve rate and wall-clock time per solved task instead of raw `tok/s`.
-
-### Latest 3090 Bench Snapshot (`Qwen4-35B` · 12 SWE-bench Verified tasks)
-
-| Stack | Verified Pass | Median Wall | Median Tokens | Prefix Cache | Timeouts | Source |
-| --- | :---: | ---: | ---: | ---: | ---: | --- |
-| **Strata + `UD-IQ4_XS`** | **10/12 (83.3%)** | **267s** | 380K | 91.0% | **0** | [3-way A/B](https://x.com/justinpbarnett/status/2129734945044156872) |
-| `llama.cpp` + `UD-IQ4_XS` | 10/12 (83.3%) | 278s | **365K** | **95.7%** | 1 | [Initial A/B](https://x.com/justinpbarnett/status/2129716959717556254) |
-| Strata + `GSQ-RCO-IQ3_XXS` | 9/12 (75.0%) | 341s | 523K | 93.0% | 3 | [Initial A/B](https://x.com/justinpbarnett/status/2129716959717556254) |
-
-Full ledger and methodology: [justinpbarnett.com/benchmarks.html](https://justinpbarnett.com/benchmarks.html)
-
-## Selected Work
+## Selected work
 
 | Project | What it is |
 | --- | --- |
-| **Kyber** *(Flagship · Jan 6, 2027)* | Local-model coding harness for 24 GB GPUs. Releasing open source Jan 6, 2027 (currently submitted to a live competition). |
-| [**justinpbarnett/ai**](https://github.com/justinpbarnett/ai) | Open-source agent harnesses, reusable skills, configs, and deterministic verification scripts used daily across local and frontier coding loops. |
-| [**MCP for Unity**](https://github.com/CoplayDev/unity-mcp) | Built the original Model Context Protocol bridge giving coding agents structured tools inside the Unity Editor. Sold to Coplay, where it continues as open source (`16.5K+` stars). |
-| **essai** | Local-first essay-writing harness built around Socratic outlines, verified first-party sources, blind multi-variant critique, and deterministic prose checks. |
+| **Kyber** *(Releasing Jan 6, 2027)* | Python harness that tests coding agents with static checks and deterministic verification gates. |
+| [**justinpbarnett/arete**](https://github.com/justinpbarnett/arete) | Agent pipeline that turns scoped tickets into tested staging pull requests for human review. |
+| [**justinpbarnett/ai**](https://github.com/justinpbarnett/ai) | Reusable agent skills, configs, and static verification scripts for local and cloud coding loops. |
+| [**MCP for Unity**](https://github.com/CoplayDev/unity-mcp) | Built the original Model Context Protocol bridge for the Unity Editor. Sold to Coplay (`16.5K+` stars). |
 
-## Operating Bias
-
-| I optimize for | I avoid |
-| --- | --- |
-| Wall-clock time per solved task on 24 GB hardware | Raw `tok/s` benchmarks divorced from solve rate |
-| Tight KV-cache budgets, strict tool schemas, real test gates | Dropping local models into cloud-sized wrappers |
-| Local-first tools with inspectable logs and state | Opaque automation that cannot explain failures |
-| Owning the tools on your bench | Renting your workflow to a $200/mo API |
+---
 
 ## Contributed
 
@@ -72,6 +52,7 @@ Open-source agent and coding tools with merged contributions.
 
 ## Links
 
-- Site & Benchmarks: [justinpbarnett.com](https://justinpbarnett.com)
+- Site and Benchmarks: [justinpbarnett.com](https://justinpbarnett.com)
+- LinkedIn: [justin-p-barnett](https://linkedin.com/in/justin-p-barnett)
 - X: [@JustinPBarnett](https://x.com/justinpbarnett)
 - YouTube: [@JustinPBarnett](https://youtube.com/@JustinPBarnett) (~43K subscribers, 3M+ views)
